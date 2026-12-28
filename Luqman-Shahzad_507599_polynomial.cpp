@@ -1,4 +1,4 @@
-#include "Polynomial.h"
+#include "polynomial.h"
 #include <map>
 #include <sstream>
 #include <cmath>

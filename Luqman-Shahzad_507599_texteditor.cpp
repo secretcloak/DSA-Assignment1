@@ -1,4 +1,4 @@
-#include "TextEditor.h"
+#include "texteditor.h"
 #include <list>
 #include <string>
 #include <unordered_map>
@@ -35,12 +35,6 @@ void TextEditor::deleteChar() {
     auto it = ed.cursor;
     --it;
     ed.cursor = ed.text.erase(it);
-
-    if (ed.cursor != ed.text.end()) {
-        ed.text.erase(ed.cursor, ed.text.end());
-    }
-
-    ed.cursor = ed.text.end();
 }
 
 void TextEditor::moveLeft() {
