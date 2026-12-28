@@ -73,9 +73,9 @@ After insert 'a': a|
 After insert 'b': ab|
 After move left: a|b
 After insert 'c': ac|b
-After delete: a|
-After move left twice: |a
-After move right twice: a|
+After delete: a|b
+After move left twice: |ab
+After move right twice: ab|
 
 UNO Game
 
@@ -98,14 +98,19 @@ Ensuring all modules are independent yet behave consistently under strict constr
 
  How to Compile & Run
 
-Compile:
+Needs CMake and a C++17 compiler.
 
-g++ main.cpp Polynomial.cpp TextEditor.cpp UNO.cpp -o Assignment1
+    cmake -S . -B build
+    cmake --build build
+    ./build/Assignment1
 
+Run the tests:
 
-Run:
+    ctest --test-dir build
 
-./Assignment1
+ Known Limitation
+
+Because the constructors could not be modified, each object's data lives in a global map keyed by the object's address. An object created at the address of a destroyed one can therefore find old data.
 
 GitHub Repository:
 

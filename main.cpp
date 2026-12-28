@@ -1,7 +1,7 @@
 #include <iostream>
-#include "Polynomial.h"
-#include "TextEditor.h"
-#include "UNO.h"
+#include "polynomial.h"
+#include "texteditor.h"
+#include "uno.h"
 
 int main() {
     // ---------------- POLYNOMIAL ----------------
